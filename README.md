@@ -162,11 +162,11 @@ The tests fake the CPSC API and keep products in memory, so they run offline and
 ## MATCHING AND ALERTS TEST RESULTS
 
 ### Recalled product: GET /products/10/recalls
-<img width="871" height="531" alt="recalled 2" src="https://github.com/user-attachments/assets/727a4c9c-7bad-4642-896d-81ddafd204fa" />
+<img width="845" height="535" alt="get10" src="https://github.com/user-attachments/assets/4c6c90fc-fdb4-4741-ab31-9f703a3df9f1" />
 
 ### Product with no recall: GET /products/2/recalls
-<img width="845" height="535" alt="get10" src="https://github.com/user-attachments/assets/7c971ba7-9420-4e7c-a058-99fc2b2b2fc9" />
-![Uploading recalled 2.png…]()
+
+<img width="871" height="531" alt="recalled 2" src="https://github.com/user-attachments/assets/d66a371e-6737-43d6-aa32-92ab7ceefcd7" />
 
 ### Alerts: GET /alerts
 
