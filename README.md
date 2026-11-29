@@ -12,7 +12,16 @@ Built with Python and FastAPI. Recall data comes from the public CPSC Recalls AP
 | Abhirup (Member 2) | CPSC integration: recall model, CPSC client, caching, recall search |
 | Swathi (Member 3) | Matching and alerts: product recalls, alerts |
 
+## How to run
 
+```
+git clone https://github.com/Abhirup-code/product-recall-alert-api.git
+cd product-recall-alert-api
+pip install -r requirements.txt
+python -m uvicorn main:app --reload
+```
+
+Open http://127.0.0.1:8000/docs to try every endpoint.
 
 ## Endpoints
 
@@ -123,7 +132,8 @@ pytest -v
 
 The tests fake the CPSC API and keep products in memory, so they run offline and never change `products.json`.
 
-<img width="1459" height="951" alt="Screenshot 2026-11-20 at 3 05 07 AM" src="https://github.com/user-attachments/assets/8c6f02ab-188f-448c-a2d6-b9059b697c4d" />
+<img width="958" height="521" alt="22 passed" src="https://github.com/user-attachments/assets/2b8b0cc5-00f6-4390-a9a0-f35c8bbc832f" />
+
 
 ## POSTMAN TEST RESULTS
 
@@ -149,4 +159,19 @@ The tests fake the CPSC API and keep products in memory, so they run offline and
 
 <img width="1275" height="901" alt="image" src="https://github.com/user-attachments/assets/38492068-725d-49f6-a835-34a35afe94b0" />
 
+## MATCHING AND ALERTS TEST RESULTS
+
+### Recalled product: GET /products/10/recalls
+<img width="871" height="531" alt="recalled 2" src="https://github.com/user-attachments/assets/727a4c9c-7bad-4642-896d-81ddafd204fa" />
+
+### Product with no recall: GET /products/2/recalls
+<img width="845" height="535" alt="get10" src="https://github.com/user-attachments/assets/7c971ba7-9420-4e7c-a058-99fc2b2b2fc9" />
+![Uploading recalled 2.png…]()
+
+### Alerts: GET /alerts
+
+<img width="854" height="543" alt="alerts" src="https://github.com/user-attachments/assets/4c3575d0-75a5-49f9-9bb2-0472e012ef1b" />
+
+### Unknown product: GET /products/99/recalls (404)
+<img width="835" height="530" alt="404 error" src="https://github.com/user-attachments/assets/31b4a477-60ce-4986-9ff9-3bfafd736c04" />
 
