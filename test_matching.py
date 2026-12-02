@@ -1,5 +1,4 @@
 # Tests for matching and alerts (Member 3) - run with pytest -v
-# CPSC is faked so tests run offline and never change products.json
 
 import httpx
 import pytest
